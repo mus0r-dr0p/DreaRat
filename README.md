@@ -79,7 +79,7 @@ Stuff like start on boot have to be turned on and can be turned off
 ## Setup
 
 ### 1. Download & Install
-[Download the folder by clicking on this blue text](https://github.com/mus0r-dr0p)
+[Download the release by clicking on this blue text](https://github.com/mus0r-dr0p/DreaRat/releases/tag/v1.0)
 
 ### 2. Install Dependencies
 (if you don't have theses already)
