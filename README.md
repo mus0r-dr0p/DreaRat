@@ -164,4 +164,11 @@ People can get your Token by converting the exe back into raw files so you can e
 
 
 ### 10.
-No files yet repo not done yet
+This isn't a repost of some other Discord Rat so some things may have bugs
+-----------------------------------------------------------------------------------
+I tried to keep it as simple as possible when making it
+-----------------------------------------------------------------------------------
+If you have a suggestion feel free to make a comment
+-----------------------------------------------------------------------------------
+I will be working to improve and post new releases with bug fix's and more features
+-----------------------------------------------------------------------------------
